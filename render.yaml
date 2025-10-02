@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: scriptchild
+    env: python
+    plan: free
+    region: oregon   # or frankfurt if closer
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn server:app --host 0.0.0.0 --port 10000
+    autoDeploy: true

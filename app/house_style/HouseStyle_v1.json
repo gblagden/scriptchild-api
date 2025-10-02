@@ -1,0 +1,75 @@
+{
+  "name": "HouseStyle_v1",
+  "font": {
+    "family": "Calibri",
+    "size_pt": 11
+  },
+  "page": {
+    "margins_twips": {
+      "top": 720,
+      "right": 720,
+      "bottom": 720,
+      "left": 720
+    }
+  },
+  "table": {
+    "columns_twips": [
+      1215,
+      2985,
+      6180
+    ],
+    "borders": {
+      "style": "single",
+      "size_eighths_pt": 8,
+      "color_hex": "#000000"
+    }
+  },
+  "row_shading_rules": [
+    {
+      "match": {
+        "description_equals": "VO"
+      },
+      "fill_hex": "#B4C6E7"
+    },
+    {
+      "match": {
+        "description_equals": "TITLES"
+      },
+      "fill_hex": "#FFFF00"
+    },
+    {
+      "match": {
+        "description_equals": "ASTON"
+      },
+      "fill_hex": "#FFFF00"
+    },
+    {
+      "match": {
+        "description_equals": "TITLE ASTON"
+      },
+      "fill_hex": "#FFFF00"
+    },
+    {
+      "match": {
+        "description_contains": "START OF PART"
+      },
+      "fill_hex": "#F7CAAC"
+    },
+    {
+      "match": {
+        "description_contains": "END OF PART"
+      },
+      "fill_hex": "#F7CAAC"
+    },
+    {
+      "match": {
+        "description_equals": "CREDITS START"
+      },
+      "fill_hex": "#F7CAAC"
+    }
+  ],
+  "text_conventions": {
+    "description_caps": true,
+    "vo_script_caps": true
+  }
+}
